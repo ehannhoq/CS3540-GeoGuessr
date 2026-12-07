@@ -12,7 +12,7 @@ from kaggle.api.kaggle_api_extended import KaggleApi
 
 DATASET = "ubitquitin/geolocation-geoguessr-images-50k"
 
-COUNTRIES = ["Brazil, Japan, United States"]
+COUNTRIES = ["Brazil", "Japan", "United States"]
 
 IMAGES_PER_COUNTRY = 1000
 TRAIN_RATIO = 0.80
