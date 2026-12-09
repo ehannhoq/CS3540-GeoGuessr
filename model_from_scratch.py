@@ -27,8 +27,9 @@ class ScratchCNN(nn.Module):
         )
 
         self.classifier = nn.Sequential(
+            nn.AdaptiveAvgPool2d((1, 1)), #averages values into single spatial value
             nn.Flatten(),
-            nn.Linear(128*30*30,256),
+            nn.Linear(128,256),
             nn.ReLU(),
             nn.Dropout(.5),
             nn.Linear(256,3),
